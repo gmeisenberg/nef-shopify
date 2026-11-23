@@ -532,6 +532,17 @@
       "slideshow_zyJNR8": {
         "type": "slideshow",
         "blocks": {
+          "image_xd4JkU": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/NEF120-admat-IG-4x5.jpg",
+              "alignment": "center center",
+              "slide_title": "",
+              "subheading": "",
+              "button_label": "",
+              "button_link": "shopify://collections/burning-hammer-burning-hammer"
+            }
+          },
           "image_UjcRht": {
             "type": "image",
             "settings": {
@@ -600,6 +611,7 @@
           }
         },
         "block_order": [
+          "image_xd4JkU",
           "image_UjcRht",
           "image_kUwkYG",
           "image_hPGMdj",
