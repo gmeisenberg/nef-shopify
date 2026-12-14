@@ -46,7 +46,7 @@
     "favicon": "shopify://shop_images/NEF-icon.jpg",
     "message": true,
     "home_page_only": false,
-    "message_text": "<p>YEAR END SALE: <strong>25% OFF EVERYTHING</strong> THRU JAN 05</p>\n<p><em>Applied at checkout, excludes Pre-Orders &amp; Grab Bags</em></p>",
+    "message_text": "<!-- <p>YEAR END SALE: <strong>25% OFF EVERYTHING</strong> THRU JAN 05</p>\n<p><em>Applied at checkout, excludes Pre-Orders &amp; Grab Bags</em></p> -->\n<p><a href=\"/flash-sale\"><strong>ALL PHYSICAL MEDIA ONLY $2 USD</strong> until Dec 15 23:59 EST</a></p>\n<p><em>Excludes Pre-Orders, Box Sets &amp; Grab Bags</em></p>",
     "message_bg_color": "#DD0000",
     "message_text_color": "#FFFFFF",
     "enable_ajax": true,
