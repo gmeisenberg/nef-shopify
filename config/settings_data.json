@@ -532,6 +532,17 @@
       "slideshow_zyJNR8": {
         "type": "slideshow",
         "blocks": {
+          "image_PRUxNf": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/2026-NEF-Year-End-Sale-4x5.jpg",
+              "alignment": "center center",
+              "slide_title": "",
+              "subheading": "",
+              "button_label": "",
+              "button_link": ""
+            }
+          },
           "image_xd4JkU": {
             "type": "image",
             "settings": {
@@ -611,6 +622,7 @@
           }
         },
         "block_order": [
+          "image_PRUxNf",
           "image_xd4JkU",
           "image_UjcRht",
           "image_kUwkYG",
