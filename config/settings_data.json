@@ -137,6 +137,17 @@
       "1599935624432": {
         "type": "slideshow",
         "blocks": {
+          "image_tamG7V": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/2026-NEF-Year-End-Sale-1920x640.jpg",
+              "alignment": "center center",
+              "slide_title": "",
+              "subheading": "",
+              "button_label": "",
+              "button_link": ""
+            }
+          },
           "image_wde6d6": {
             "type": "image",
             "settings": {
@@ -216,6 +227,7 @@
           }
         },
         "block_order": [
+          "image_tamG7V",
           "image_wde6d6",
           "image_4EkEzH",
           "image_jyg8NP",
